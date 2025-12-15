@@ -1,0 +1,26 @@
+{
+  "name": "graphql-library-backend",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "dev": "nodemon index.js"
+  },
+  "dependencies": {
+    "@apollo/server": "^4.9.3",
+    "@graphql-tools/schema": "^10.0.30",
+    "apollo-server": "^3.13.0",
+    "bcrypt": "^5.1.1",
+    "cors": "^2.8.5",
+    "dotenv": "^16.6.1",
+    "express": "^4.22.1",
+    "graphql": "^16.12.0",
+    "graphql-subscriptions": "^2.0.0",
+    "graphql-ws": "^5.16.2",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^7.8.8",
+    "ws": "^8.18.3"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.11"
+  }
+}
